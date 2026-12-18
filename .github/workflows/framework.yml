@@ -63,7 +63,7 @@ jobs:
       run: |
         cd framework
         python -m poetry install --all-extras
-        
+
     - name: Install taplo for TOML formatting checks
       if: ${{ needs.changes.outputs.framework == 'true' }}
       run: |
